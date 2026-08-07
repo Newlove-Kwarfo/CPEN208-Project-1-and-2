@@ -1,0 +1,73 @@
+.regAuthBackground {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: #1f283a;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.regAuthContainer {
+  width: 350px;
+  max-width: 600px;
+  padding: 2.5rem;
+  border-radius: 25px;
+  box-shadow: 2px 2px 15px 5px rgba(0, 0, 0, 0.393);
+
+  
+  /* Palette assignments */
+  background-color: #0b172b;
+  color: #cccccc;
+  border: 1px solid #B69A64;
+  ;
+}
+
+.regAuthContainer h2{
+    color: #cca964;
+}
+
+.regAuthContainer p{
+    color: #9d9b9b;
+}
+.regAuthContainer input{
+    max-width: 330px;
+    border: solid 2px #e8c787;
+    border-radius: 15px;
+    background-color: #fde7bd;
+    color: #475979;
+}
+
+.regAuthContainer select{
+    max-width: 350px;
+    border: solid 2px #e8c787;
+    border-radius: 15px;
+    background-color: #fde7bd;
+    color: #475979;
+}
+
+.actionButtons{
+  display: flex;
+  gap: 1em;
+}
+
+.regAuthContainer button{
+    max-width: 200px;
+    border: none;
+    border-radius: 35px;
+    background-color: #846128; 
+
+    color: #fde7bd;
+    font-weight: 600;
+    font-family: inherit;
+    font-size: 1.025rem;
+
+    transition: transform 0.3s ease;
+}
+
+.regAuthContainer button:hover {
+ transform: translateX(-1px) translateY(-1px);
+}
+

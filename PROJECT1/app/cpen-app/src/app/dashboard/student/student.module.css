@@ -1,0 +1,119 @@
+.dashboardContainer {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: #1f283a;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+
+}
+
+.dashboardContainer div{
+    margin: 0px 5rem;
+}
+
+.dashboardContainer h1{
+    color: #ebb957;
+    margin: 2rem 5rem 0rem ;
+}
+
+.dashboardContainer h2{
+    color: rgb(251, 218, 152);
+}
+
+.profileCard {
+  width: 70%;
+  max-width: 600px;
+  padding: 1.5rem;
+  border-radius: 25px;
+  
+  /* Palette assignments */
+  background-color: #0b172b;
+  color: #fdf8e9;
+  border: 1px solid #B69A64;
+  ;
+}
+
+.profileCard strong{
+    color: #8899bd;
+}
+
+.enrolledCourses {
+  width: 70%;
+  padding: 1.5rem;
+  border-radius: 15px;
+  
+  background-color: #0b172b52;
+  color: #fdf8e9;
+}
+
+.coursesTable{
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fcebd0;
+
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #B69A64; 
+}
+
+.coursesheaderRow {
+  background-color: #846128; 
+  color: #ffffff;
+  text-align: left;
+
+  padding: 12px;
+}
+.coursesTable th {
+  padding: 12px;
+  border-bottom: 1px solid #CDCCD5;
+}
+
+.coursesTable td {
+  padding: 12px;
+  border-bottom: 1px solid #CDCCD5;
+  color:#0b172b;
+}
+
+.paymentHistory {
+  width: 70%;
+  padding: 1.5rem;
+  border-radius: 15px;
+  
+  background-color: #0b172b52;
+  color: #fdf8e9;
+}
+
+.paymentTable{
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fcebd0;
+
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #B69A64; 
+}
+
+.paymentheaderRow {
+  background-color: #846128; 
+  color: #ffffff;
+  text-align: left;
+
+  padding: 12px;
+}
+.paymentTable th {
+  padding: 12px;
+  border-bottom: 1px solid #CDCCD5;
+}
+
+.paymentTable td {
+  padding: 12px;
+  border-bottom: 1px solid #CDCCD5;
+  color:#0b172b;
+}
+
+

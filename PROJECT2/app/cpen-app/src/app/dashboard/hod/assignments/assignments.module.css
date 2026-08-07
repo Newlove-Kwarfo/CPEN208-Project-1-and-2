@@ -1,0 +1,22 @@
+.container {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 50px;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: #1f283a;
+  color: white;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  align-content: center;
+  justify-content: center;
+
+
+}
+
+.container h1{
+    color: #ebb957;
+}
